@@ -1,0 +1,24 @@
+name: "Test Case Fitur IT-Loker (QA)"
+description: "Daftar skenario pengujian fitur proyek IT-Loker"
+title: "[Test Case][IT-Loker] Fitur: "
+labels: ["Test Case", "Quality Assurance"]
+body:
+  - type: input
+    id: ref
+    attributes:
+      label: "Link Figma UI/UX & Dokumen PRD System Analyst"
+  - type: textarea
+    id: positive
+    attributes:
+      label: "Skenario Normal (Positive Case)"
+      value: |
+        - [ ] Alur utama berjalan sukses sesuai PRD
+        - [ ] Tampilan Desktop & HP sesuai Figma
+  - type: textarea
+    id: negative
+    attributes:
+      label: "Skenario Error & Keamanan (Negative Case)"
+      value: |
+        - [ ] Form kosong / format salah ditolak dengan pesan jelas (bukan Error 500)
+        - [ ] Hak akses aman (Pelamar tidak bisa buka menu HRD/Admin)
+        - [ ] F12 Console & Network bersih dari error merah
