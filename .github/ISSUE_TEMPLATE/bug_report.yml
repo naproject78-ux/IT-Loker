@@ -1,0 +1,63 @@
+name: "Laporan Bug IT-Loker (QA)"
+description: "Formulir pelaporan bug/error pada proyek IT-Loker (Pilih Role PIC tujuan)"
+title: "[Bug][IT-Loker] Deskripsi singkat masalah"
+labels: ["Bug"]
+body:
+  - type: dropdown
+    id: role
+    attributes:
+      label: "Role PIC Tujuan (Pengganti Assignees)"
+      description: "Pilih role yang bertanggung jawab menindaklanjuti temuan ini"
+      options:
+        - "Software Engineer"
+        - "ML Engineer"
+        - "UI/UX Designer"
+        - "DevOps Engineer"
+        - "System Analyst"
+        - "Marketing Analyst"
+        - "IT Project Manager"
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: "Tingkat Keparahan (Priority)"
+      options:
+        - "Urgent (Blocker / fitur utama mati)"
+        - "High (Wajib diperbaiki sebelum rilis)"
+        - "Medium (Terganggu tapi masih ada alternatif)"
+        - "Low (Minor / kosmetik)"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: "URL Staging & Perangkat/Browser"
+      placeholder: "Contoh: https://staging-itloker... | Chrome Linux Mint / HP Android"
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Langkah Reproduksi (Steps to Reproduce)"
+      value: |
+        1. Buka halaman ...
+        2. Login sebagai (Pelamar / HRD / Admin) ...
+        3. Klik ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Hasil yang Seharusnya (Expected)"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Hasil Aktual yang Terjadi (Actual)"
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: "Lampiran Screenshot / Video / Error F12 Network"
+      placeholder: "Drag-and-drop screenshot ke sini"
